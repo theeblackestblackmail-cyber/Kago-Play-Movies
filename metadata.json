@@ -1,0 +1,6 @@
+{
+  "name": "KinoVault",
+  "description": "Minimalist dark cinematic movie and TV discovery platform with TMDB metadata, custom HTML5/HLS playback, watchlist sharing, and offline video library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

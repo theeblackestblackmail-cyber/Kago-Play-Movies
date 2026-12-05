@@ -1,0 +1,16 @@
+{
+  "appId": "com.kagoplay.app",
+  "appName": "Kago Play",
+  "webDir": "dist",
+  "backgroundColor": "#0B0D12",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "backgroundColor": "#0B0D12",
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}

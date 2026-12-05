@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0B0D12;
+    color: #F4F6FA;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  body {
+    background-color: #0B0D12;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal media carousels */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom subtle scrollbars for modals and lists */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0D12;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Safe area bottom padding for mobile tab bar */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Custom Video Subtitle Styling */
+video::cue {
+  font-family: var(--font-sans);
+  line-height: 1.45;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+.kv-sub-sm video::cue {
+  font-size: 0.9rem;
+}
+.kv-sub-md video::cue {
+  font-size: 1.15rem;
+}
+.kv-sub-lg video::cue {
+  font-size: 1.45rem;
+}
+.kv-sub-xl video::cue {
+  font-size: 1.8rem;
+}
+
+.kv-sub-bg-none video::cue {
+  background-color: transparent;
+}
+.kv-sub-bg-semi video::cue {
+  background-color: rgba(11, 13, 18, 0.72);
+}
+.kv-sub-bg-solid video::cue {
+  background-color: rgba(11, 13, 18, 0.96);
+}
+
+.kv-sub-color-white video::cue {
+  color: #FFFFFF;
+}
+.kv-sub-color-amber video::cue {
+  color: #FCD34D;
+}
+.kv-sub-color-cyan video::cue {
+  color: #A5F3FC;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
